@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{title}}</title>
+</head>
+<body>
+    {% for n in clist %}
+    <h1 style="text-align: start; color:blueviolet; background-color: bisque;">
+    {{forloop.counter}} : {{n}}
+    {% comment %} forloop.counter0 {% endcomment %}
+    {% comment %} forloop.recounter {% endcomment %}
+    {% comment %} forloop.recounter0 {% endcomment %}
+    {% comment %} forloop.first {% endcomment %}
+    {% comment %} forloop.last {% endcomment %}
+    </h1>
+    {% endfor %}
+
+    <table border=2 cellpadding=10>
+        <tr>
+            <th>Name</th>
+            <th>Address</th>
+        </tr>
+
+        {% for d in studentDetails %}
+        <tr>
+            <td>{{ d.name }}</td>
+            <td>{{ d.address }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+    
+        <h2>Number List:</h2>
+        {% if number|length > 0 %}
+        {% for n in number %}
+            {% if n > 10 %}
+            <div>{{ n }}</div>
+            {% endif %}
+        {% endfor %}
+        {% else %}
+            No data is found. 
+        {% endif %}
+</body>
+</html>

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Sans:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  {%  include "header.html" %}
+  <!-- VIDEO BACKGROUND -->
+    <div class="video-container">
+        <video autoplay muted loop>
+            <source src="/static/vedios/70215-533814723_small.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay">
+            <h1>Welcome to e-Learning</h1>
+            <p>Enhance your skills with our courses</p>
+            <a href="#" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#loginModal">Get Started</a>
+        </div>
+    </div>
+    <!-- TEXT BANNER -->
+    <div class="container-fluid bg-warning text-dark py-4 text-banner">
+      <div class="row text-center align-items-center bottom-banner">
+        <div class="col-sm">
+          <h5 class="mb-0">
+            <i class="fas fa-book-open me-3"></i>
+            50+ Online Courses
+          </h5>
+        </div>
+        <div class="col-sm">
+          <h5 class="mb-0">
+            <i class="fas fa-users me-3"></i>
+            Expert Instructors
+          </h5>
+        </div>
+        <div class="col-sm">
+          <h5 class="mb-0">
+            <i class="fas fa-keyboard me-3"></i>
+            Life Time Access
+          </h5>
+        </div>
+      </div>
+    </div>
+
+   <!-- POPULAR COURSES -->
+<div class="container mt-5">
+  <h1 class="text-center mb-4">Popular Courses</h1>
+
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+        <div class="card h-100 shadow-sm course-card">
+          <img src="/static/images/biology.jpeg" class="card-img-top" alt="Biology">
+          <div class="card-body">
+            <h5 class="card-title">Biology</h5>
+            <p class="card-text">Explore the wonders of life science through interactive lessons and visuals.</p>
+          </div>
+          <div class="card-footer d-flex justify-content-between align-items-center">
+            <p class="mb-0">
+              Price: <small><del>$800</del></small>
+              <span class="fw-bold text-success ms-2">$350</span>
+            </p>
+            <span class="btn btn-primary btn-sm">Enroll</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <!-- card 2 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+      <div class="card h-100 shadow-sm course-card">
+        <img src="/static/images/physics.jpg" class="card-img-top" alt="Biology">
+        <div class="card-body">
+          <h5 class="card-title">Physics</h5>
+          <p class="card-text">Master the basics of Physics in an engaging and interactive format.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <p class="mb-0">
+            Price: <small><del>$800</del></small>
+            <span class="fw-bold text-success ms-2">$400</span>
+          </p>
+          <a href="#" class="btn btn-primary btn-sm">Enroll</a>
+        </div>
+      </div>
+      </a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+      <div class="card h-100 shadow-sm course-card">
+        <img src="/static/images/chemistry.png" class="card-img-top" alt="Biology">
+        <div class="card-body">
+          <h5 class="card-title">Chemistry</h5>
+          <p class="card-text">Learn atoms, bonds, and reactions with easy-to-understand examples.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <p class="mb-0">
+            Price: <small><del>$800</del></small>
+            <span class="fw-bold text-success ms-2">$400</span>
+          </p>
+          <a href="#" class="btn btn-primary btn-sm">Enroll</a>
+        </div>
+      </div>
+      </a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+      <div class="card h-100 shadow-sm course-card">
+        <img src="/static/images/Maths.jpg" class="card-img-top" alt="Biology">
+        <div class="card-body">
+          <h5 class="card-title">Mathmetics</h5>
+          <p class="card-text">Understand numbers, algebra, and geometry from scratch.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <p class="mb-0">
+            Price: <small><del>$800</del></small>
+            <span class="fw-bold text-success ms-2">$350</span>
+          </p>
+          <a href="#" class="btn btn-primary btn-sm">Enroll</a>
+        </div>
+      </div>
+      </a>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+      <div class="card h-100 shadow-sm course-card">
+        <img src="/static/images/It.jpeg" class="card-img-top" alt="Biology">
+        <div class="card-body">
+          <h5 class="card-title">Information Technology</h5>
+          <p class="card-text">Start your coding journey with Python and logic building.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <p class="mb-0">
+            Price: <small><del>$1200</del></small>
+            <span class="fw-bold text-success ms-2">$500</span>
+          </p>
+          <a href="#" class="btn btn-primary btn-sm">Enroll</a>
+        </div>
+      </div>
+      </a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-md-4">
+      <a href="#" class="text-decoration-none text-dark">
+      <div class="card h-100 shadow-sm course-card">
+        <img src="/static/images/statics.png" class="card-img-top" alt="Biology">
+        <div class="card-body">
+          <h5 class="card-title">Statistics</h5>
+          <p class="card-text">Build strong statistics skill and startegy in statistics.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <p class="mb-0">
+            Price: <small><del>$1000</del></small>
+            <span class="fw-bold text-success ms-2">$450</span>
+          </p>
+          <a href="#" class="btn btn-primary btn-sm">Enroll</a>
+        </div>
+      </div>
+      </a>
+    </div>
+  </div>
+    <div class="text-center m-2 mt-5">
+      <a class="btn btn-warning btn-sm" href="">View All Courses</a>
+    </div>
+</div>
+
+<!-- CONTACT US -->
+<div class="container py-4" id="contact"> 
+  <h1 class="text-center fw-bold mb-4 text-dark">Contact Us</h1> 
+  <div class="row justify-content-center g-3"> 
+    
+    <!-- Contact Form -->
+    <div class="col-lg-7 mb-3">
+      <div class="card shadow-lg border-0 p-3 rounded-4"> 
+        <form action="" method="post">
+          <div class="mb-3"> 
+            <label class="form-label fw-semibold">Name</label>
+            <input type="text" name="name" class="form-control py-2" placeholder="Enter your name" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Subject</label>
+            <input type="text" name="subject" class="form-control py-2" placeholder="Subject" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Email</label>
+            <input type="email" name="email" class="form-control py-2" placeholder="Enter your email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label fw-semibold">Message</label>
+            <textarea name="message" class="form-control py-2" rows="3" placeholder="How can we help you?" required></textarea>
+          </div>
+          <div class="d-grid">
+            <button type="submit" class="btn btn-primary btn-lg rounded-pill shadow-sm">
+              <i class="fas fa-paper-plane me-2"></i>Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+<!-- Contact Info -->
+<div class="col-lg-4 mb-3">
+  <div class="card bg-light shadow-lg text-center p-3 border-0 rounded-4 h-100">
+    <h4 class="mb-3 text-dark fw-bold">e-Learning</h4>
+
+    <p class="mb-2">
+      <i class="fas fa-map-marker-alt me-2 text-primary"></i>
+      IIG-Versity, Patia, Bhubaneswar
+    </p>
+    <p class="mb-2">
+      <i class="fas fa-phone me-2 text-primary"></i>
+      <a href="tel:+6372970687" class="text-decoration-none text-dark">+6372970687</a>
+    </p>
+    <p class="mb-2">
+      <i class="fas fa-envelope me-2 text-primary"></i>
+      <a href="mailto:info@e-learning.com" class="text-decoration-none text-dark">info@e-learning.com</a>
+    </p>
+    <p class="mb-2">
+      <i class="fas fa-globe me-2 text-primary"></i>
+      <a href="https://www.e-learning.com" target="_blank" class="text-decoration-none text-dark">www.e-learning.com</a>
+    </p>
+
+    <!-- Social Media Icons -->
+    <div class="mt-4 d-flex justify-content-center gap-3">
+      <a href="#" target="_blank" class="social-icon rounded-circle d-flex align-items-center justify-content-center">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#" target="_blank" class="social-icon rounded-circle d-flex align-items-center justify-content-center">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="#" target="_blank" class="social-icon rounded-circle d-flex align-items-center justify-content-center">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+      <a href="#" target="_blank" class="social-icon rounded-circle d-flex align-items-center justify-content-center">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+  </div>
+</div>
+
+  <!-- STUDENT FEEDBACK -->
+<div class="container-fluid py-5 bg-light" id="feedback">
+  <h1 class="text-center fw-bold mb-5 text-dark">Student's Feedback</h1>
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        
+        <!-- Indicators (dots) -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        </div>
+
+        <!-- Carousel items -->
+        <div class="carousel-inner">
+          <!-- Testimonial 1 -->
+          <div class="carousel-item active">
+            <div class="testimonial card border-0 shadow-sm p-4 text-center rounded-4">
+              <p class="description fst-italic text-muted">
+                "Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati temporibus ex reiciendis, rerum ad."
+              </p>
+              <div class="pic my-3">
+                <img src="/static/images/rashmi.jpg" alt="Rashmi Ranjan" class="rounded-circle shadow" width="80" height="80">
+              </div>
+              <div class="testimonial-prof">
+                <h5 class="fw-semibold mb-0">Rashmi Ranjan</h5>
+                <small class="text-primary">Web Developer</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="carousel-item">
+            <div class="testimonial card border-0 shadow-sm p-4 text-center rounded-4">
+              <p class="description fst-italic text-muted">
+                "Thanks to e-Learning, I was able to land a great internship. The courses are very practical and engaging!"
+              </p>
+              <div class="pic my-3">
+                <img src="/static/images/sumit.jpg" alt="Sumit Das" class="rounded-circle shadow" width="80" height="80">
+              </div>
+              <div class="testimonial-prof">
+                <h5 class="fw-semibold mb-0">Sumit Das</h5>
+                <small class="text-primary">Frontend Intern</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="carousel-item">
+            <div class="testimonial card border-0 shadow-sm p-4 text-center rounded-4">
+              <p class="description fst-italic text-muted">
+                "The mentors are super supportive, and the structure is easy to follow. I highly recommend it to beginners!"
+              </p>
+              <div class="pic my-3">
+                <img src="/static/images/anjali.jpg" alt="Anjali Sahu" class="rounded-circle shadow" width="80" height="80">
+              </div>
+              <div class="testimonial-prof">
+                <h5 class="fw-semibold mb-0">Anjali Sahu</h5>
+                <small class="text-primary">UI/UX Designer</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="carousel-item">
+            <div class="testimonial card border-0 shadow-sm p-4 text-center rounded-4">
+              <p class="description fst-italic text-muted">
+                "I loved the flexible schedule and the real-world projects. This platform boosted my confidence a lot!"
+              </p>
+              <div class="pic my-3">
+                <img src="/static/images/rohit.png" alt="Rohit Kumar" class="rounded-circle shadow" width="80" height="80">
+              </div>
+              <div class="testimonial-prof">
+                <h5 class="fw-semibold mb-0">Rohit Kumar</h5>
+                <small class="text-primary">Backend Developer</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<div class="container-fluid bg-light p-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <!-- About Us -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold text-primary mb-3">About Us</h5>
+        <p class="text-muted">
+          We are a premier online education platform offering industry-relevant skills and certifications to prepare you for future-ready careers.
+        </p>
+        <!-- Social Icons -->
+        <div class="d-flex justify-content-center justify-content-md-start gap-3 mt-3">
+          <a href="#" class="text-primary"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-primary"><i class="fab fa-twitter fa-lg"></i></a>
+          <a href="#" class="text-primary"><i class="fab fa-linkedin fa-lg"></i></a>
+          <a href="#" class="text-primary"><i class="fab fa-instagram fa-lg"></i></a>
+        </div>
+      </div>
+
+      <!-- Categories -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold text-primary mb-3">Categories</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Web Development</a></li>
+          <li><a href="#" class="footer-link">Web Designing</a></li>
+          <li><a href="#" class="footer-link">Android App</a></li>
+          <li><a href="#" class="footer-link">iOS Development</a></li>
+          <li><a href="#" class="footer-link">Data Science</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Us -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold text-primary mb-3">Contact Us</h5>
+        <p class="text-muted mb-1">e-Learning</p>
+        <p class="text-muted mb-1">IIG-Versity</p>
+        <p class="text-muted mb-1">Patia, Bhubaneswar</p>
+        <p class="text-muted">Ph: <a href="tel:+6372970687" class="footer-link">+6372970687</a></p>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold text-primary mb-3">Subscribe</h5>
+        <p class="text-muted">Get updates about our latest courses and offers.</p>
+        <form class="d-flex flex-column gap-2">
+          <input type="email" class="form-control form-control-sm" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% include "footer.html" %}
+
+<!-- STUDENT REGISTRATION MODAL -->
+<div class="modal fade" id="signupModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white rounded-4 shadow-lg">
+      <div class="modal-header bg-warning text-dark border-0 rounded-top-4">
+        <h5 class="modal-title">Sign Up</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form>
+          <div class="mb-3 position-relative">
+            <label for="fullName" class="form-label">Full Name*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-user"></i></span>
+              <input type="text" class="form-control" placeholder="Enter your full name">
+            </div>
+          </div>
+          <div class="mb-3 position-relative">
+            <label for="class" class="form-label">Class*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-school"></i></span>
+              <select class="form-select" id="studentClass" required>
+                <option value="" disabled selected>Select your class</option>
+                <option value="1">Class - I</option>
+                <option value="2">Class - II</option>
+                <option value="3">Class - III</option>
+                <option value="4">Class - IV</option>
+                <option value="5">Class - V</option>
+                <option value="6">Class - VI</option>
+                <option value="7">Class - VII</option>
+                <option value="8">Class - VIII</option>
+                <option value="9">Class - IX</option>
+                <option value="10">Class - X</option>
+                <option value="11">Class - XI</option>
+                <option value="12">Class - XII</option>
+              </select>
+            </div>
+          </div>
+          <div class="mb-3 position-relative">
+            <label for="email" class="form-label">Email Address*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-envelope"></i></span>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+          </div>
+          <div class="mb-3 position-relative">
+            <label for="password" class="form-label">Password*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-eye"></i></span>
+              <input type="password" class="form-control" placeholder="Enter your password">
+            </div>
+          </div>
+          <div class="mb-3 position-relative">
+            <label for="cnf_password" class="form-label">Confirm Password*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-eye"></i></span>
+              <input type="password" class="form-control" placeholder="Again enter your password">
+            </div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="form-check">
+              <input type="checkbox" class="form-check-input" id="keepLoggedIn">
+              <label class="form-check-label" for="keepLoggedIn">Keep me logged in</label>
+            </div>
+            <a href="#" class="text-warning text-decoration-none">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-warning text-dark fw-bold w-100 mb-3">REGISTER</button>
+          <div class="text-center">
+            Already have an account?
+            <a href="#" class="text-warning text-decoration-none fw-semibold" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal"> Login</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STUDENT LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content bg-dark text-white rounded-4 shadow-lg">
+      <div class="modal-header bg-warning text-dark border-0 rounded-top-4">
+        <h5 class="modal-title">Login</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <form>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-envelope"></i></span>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password*</label>
+            <div class="input-group">
+              <span class="input-group-text bg-light text-dark"><i class="fas fa-key"></i></span>
+              <input type="password" class="form-control" id="studentPassword" placeholder="Enter your password">
+            </div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="form-check">
+              <input type="checkbox" class="form-check-input" id="rememberLogin">
+              <label class="form-check-label" for="rememberLogin">Remember me</label>
+            </div>
+            <a href="#" class="text-warning text-decoration-none">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-warning text-dark w-100 mb-3 fw-bold">LOGIN</button>
+          <div class="text-center">
+            Don’t have an account?
+            <a href="#" class="text-warning text-decoration-none fw-semibold" data-bs-toggle="modal" data-bs-target="#signupModal" data-bs-dismiss="modal">Register</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- ADMIN LOGIN MODAL -->
+    <div class="modal fade" id="adminLoginModal" tabindex="-1" aria-labelledby="adminLoginModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content rounded-4 shadow">
+          <div class="modal-header bg-primary text-white">
+            <h5 class="modal-title" id="adminLoginModalLabel">Admin Login</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <div class="input-group">
+                  <span class="input-group-text bg-light text-dark"><i class="fas fa-envelope"></i></span>
+                  <input type="email" class="form-control" id="adminEmail" placeholder="Enter your email">
+                </div>
+              </div>
+              <div class="mb-3">
+                <div class="input-group">
+                  <span class="input-group-text bg-light text-dark"><i class="fas fa-lock"></i></span>
+                  <input type="email" class="form-control" id="adminEmail" placeholder="Enter your password">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">Login</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+</html>
